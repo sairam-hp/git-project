@@ -1,10 +1,10 @@
 
-name: Hello World
+name: Hello Worlde
 
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   first-hello-world-job:
@@ -15,4 +15,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Print message
-        run: echo "Hello world GA testing"
+        run: echo "Hello world GA testing-2"
